@@ -12,12 +12,12 @@ A Next.js application implementing two main tasks: a Marketwatch component with 
 - Formatted numbers and volumes for better readability
 
 ### Task 2: UI Design
-- Modern dashboard interface with clean design
+- Pixel-perfect UI design implementation
 - Responsive layout that works on all device sizes
-- Interactive components with smooth transitions
-- Statistics cards with trend indicators
-- Transaction table with status badges
-- Tab-based navigation system
+- Modern typography with bold, impactful text
+- Decorative geometric elements (squares, diamonds, circles)
+- Clean, minimalist design with strategic color accents
+- Large-scale number display with activity list
 
 ## Tech Stack
 
@@ -108,12 +108,12 @@ The drag-and-drop functionality is implemented entirely from scratch using:
 ### UI Design (Task 2)
 
 The UI design page showcases:
-- Modern card-based layout
-- Responsive grid system
-- Interactive elements with hover states
-- Dark mode support
-- Professional color scheme
-- Clean typography
+- Pixel-perfect recreation of the design mockup
+- Large typography with bold, uppercase text
+- Decorative geometric shapes (squares, diamonds, blurred circles)
+- Strategic color placement (blue, pink, red, yellow accents)
+- Responsive scaling for different screen sizes
+- Clean, minimalist layout with precise positioning
 
 ## Browser Support
 
